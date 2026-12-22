@@ -6,7 +6,7 @@ import test from 'node:test';
 const pages = 'http://localhost:8080';
 const worker = 'http://localhost:8787';
 
-for (const [path, title] of Object.entries({ '/': 'Peer to Peer', '/files/': 'Fileshare', '/screen/': 'Screenshare', '/draw/': 'Draw' })) {
+for (const [path, title] of Object.entries({ '/': 'Peer to Peer Apps', '/files/': 'Fileshare', '/screen/': 'Screenshare', '/draw/': 'Draw' })) {
   test(`${title} serves HTML, JavaScript and its favicon`, async () => {
     const page = await fetch(`${pages}${path}`);
     assert.equal(page.status, 200);
