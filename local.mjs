@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 
 const sites = { '/': '../p2p-homepage/public/', '/files/': '../p2p-fileshare/public/',
-  '/screen/': '../p2p-screenshare/public/', '/draw/': '../p2p-whiteboard/static/' };
+  '/screen/': '../p2p-screenshare/public/', '/draw/': '../p2p-whiteboard/public/' };
 const types = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', png: 'image/png', svg: 'image/svg+xml' };
 const files = /^(index\.html|style\.css|main\.js|favicon\.(png|svg))$/;
 
